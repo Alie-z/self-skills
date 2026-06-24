@@ -1,0 +1,4 @@
+interface:
+  display_name: "Douyin Download"
+  short_description: "Download Douyin videos from share links"
+  default_prompt: "Use $douyin-download to download this Douyin video link to a local downloads folder."

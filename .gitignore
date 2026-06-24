@@ -1,0 +1,27 @@
+.DS_Store
+
+# Local secrets and machine-specific configuration
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Runtime and dependency artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+node_modules/
+downloads/
+.codex-runtime/
+
+# Bundled/runtime skills that should not live in this self-skills repo
+.system/
+playwright/
+
+# Playwright generated output if tests are added later
+playwright-report/
+test-results/
+blob-report/
+.playwright/
